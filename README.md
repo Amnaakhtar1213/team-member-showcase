@@ -1,6 +1,6 @@
 ## TEAM-MEMBER-SHOWCASE
 
-A Modern, responsive team-member-showcase built with *HTML* and *CSS*.This layout is perfect for portfolios, company websites, or project landing page where you want to highlight your team in a stylish, professional way.
+A Modern, responsive team-member-showcase project built with *HTML* and *CSS*.This layout is perfect for portfolios, company websites, or project landing page where you want to highlight your team in a stylish, professional way.
 
 --------------------------------
 
@@ -28,13 +28,13 @@ A Modern, responsive team-member-showcase built with *HTML* and *CSS*.This layou
 ## SCREENSHOT 🎬
 
 Here's what the page look like
-[Team-member-showcase Screenshot](ss.png)
+- [Team-member-showcase Screenshot](ss.png)
 
 ------------------------------------
 
 ## LIVE-DEMO 🌐
 
-[Click here for live demo]()
+- [Click here for live demo](https://amnaakhtar1213.github.io/team-member-showcase/)
 
 -----------------------------------
 
