@@ -28,7 +28,8 @@ A Modern, responsive team-member-showcase project built with *HTML* and *CSS*.Th
 ## SCREENSHOT 🎬
 
 Here's what the page look like
-- [Team-member-showcase Screenshot](ss.png)
+- [Team-member-showcase Screenshot-1](ss-1.png)
+- [Team-member-showcase Screenshot-2](ss-2.png)
 
 ------------------------------------
 
