@@ -1,0 +1,43 @@
+## TEAM-MEMBER-SHOWCASE
+
+A Modern, responsive team-member-showcase built with *HTML* and *CSS*.This layout is perfect for portfolios, company websites, or project landing page where you want to highlight your team in a stylish, professional way.
+
+--------------------------------
+
+## FEATURES
+
+- Dark theme with gradients colors for sleek look.
+- Responsive grid that adopt mobile, tablets and computers.
+- Interactive hover effects on cards and profile images.
+- Customize color palette through CSS.
+- Using Font-Awesome icons to make the page look good.
+
+--------------------
+
+## TECHNOLOGY
+
+1. INDEX.HTML
+2. STYLE.CSS
+
+-----------------------
+
+## HOW TO RUN 📸
+
+----------------------------
+
+## SCREENSHOT 🎬
+
+Here's what the page look like
+[Team-member-showcase Screenshot](ss.png)
+
+------------------------------------
+
+## LIVE-DEMO 🌐
+
+[Click here for live demo]()
+
+-----------------------------------
+
+## Clone the Repository ✨
+```bash
+git clone https://github.com/Amnaakhtar1213/team-member-showcase.git
